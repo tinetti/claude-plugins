@@ -28,6 +28,25 @@
         "ideation",
         "openspec"
       ]
+    },
+    {
+      "name": "tmux",
+      "source": {
+        "source": "github",
+        "repo": "tinetti/claude-tmux"
+      },
+      "description": "Launch claude sessions (with prompt/effort/model) or any command in new tmux panes/windows: /t-pane, /t-window.",
+      "repository": "https://github.com/tinetti/claude-tmux",
+      "author": {
+        "name": "John Tinetti",
+        "email": "john@tinetti.net"
+      },
+      "keywords": [
+        "tmux",
+        "pane",
+        "window",
+        "launcher"
+      ]
     }
   ]
 }
