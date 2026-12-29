@@ -35,7 +35,7 @@
         "source": "github",
         "repo": "tinetti/claude-tmux"
       },
-      "description": "Launch claude sessions (with prompt/effort/model) or any command in new tmux panes/windows: /t-pane, /t-window.",
+      "description": "Launch claude sessions (with prompt/effort/model) or any command in new tmux panes/windows: /tmux:pane, /tmux:window.",
       "repository": "https://github.com/tinetti/claude-tmux",
       "author": {
         "name": "John Tinetti",
