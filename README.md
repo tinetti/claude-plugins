@@ -25,7 +25,7 @@ Then install a plugin:
   is no state file to keep in sync and a leg done by hand counts the same as one done through the
   tool.
 - [tmux](https://github.com/tinetti/claude-tmux) — Launch claude sessions (with prompt, effort or
-  model) or any command in new tmux panes and windows: `/t-pane`, `/t-window`.
+  model) or any command in new tmux panes and windows: `/tmux:pane`, `/tmux:window`.
 
 Each plugin lives in its own repository. This repository holds only the marketplace manifest that
 points at them, so a plugin is released by tagging its own repo rather than by touching this one.
