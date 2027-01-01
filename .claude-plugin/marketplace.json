@@ -47,6 +47,26 @@
         "window",
         "launcher"
       ]
+    },
+    {
+      "name": "soyer",
+      "source": {
+        "source": "github",
+        "repo": "tinetti/soyer"
+      },
+      "description": "Turns one Claude Code session into Soyer, the orchestrator of a tmux session: it holds the plan, launches cooks for it once you approve, and always knows where each effort stands.",
+      "repository": "https://github.com/tinetti/soyer",
+      "author": {
+        "name": "John Tinetti",
+        "email": "john@tinetti.net"
+      },
+      "keywords": [
+        "tmux",
+        "orchestrator",
+        "sessions",
+        "worktrees",
+        "planning"
+      ]
     }
   ]
 }

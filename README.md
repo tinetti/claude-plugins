@@ -15,6 +15,7 @@ Then install a plugin:
 ```bash
 /plugin install waybill@tinetti
 /plugin install tmux@tinetti
+/plugin install soyer@tinetti
 ```
 
 ## Plugins
@@ -26,6 +27,9 @@ Then install a plugin:
   tool.
 - [tmux](https://github.com/tinetti/claude-tmux) — Launch claude sessions (with prompt, effort or
   model) or any command in new tmux panes and windows: `/tmux:pane`, `/tmux:window`.
+- [soyer](https://github.com/tinetti/soyer) — Turns one Claude Code session into Soyer, the
+  orchestrator of a tmux session: it holds the plan, launches cooks for it once you approve, and
+  always knows where each effort stands.
 
 Each plugin lives in its own repository. This repository holds only the marketplace manifest that
 points at them, so a plugin is released by tagging its own repo rather than by touching this one.
